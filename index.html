@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cristo Altruista Trading | Comunidad educativa de trading algorítmico y ATAS</title>
+    <meta name="description" content="Comunidad educativa sin ánimo de lucro. Enseñamos análisis de mercado con ATAS, trading algorítmico, opciones y gestión de riesgo. Material gratuito y sesiones en directo.">
+    <meta name="theme-color" content="#07090e">
+    <meta property="og:title" content="Cristo Altruista Trading">
+    <meta property="og:description" content="Comunidad educativa sin ánimo de lucro: ATAS, trading algorítmico, opciones y gestión de riesgo.">
+    <meta property="og:type" content="website">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         BARRA SUPERIOR · TIKTOK LIVE
+         Va arriba de todo, antes del menú: es lo primero que pasa en la
+         academia todos los días, no un botón más entre otros.
+         ══════════════════════════════════════════════════════════════════ -->
+    <div class="top-live-bar">
+        <a href="https://www.tiktok.com/@cristoaltruistatrading" target="_blank" rel="noopener" class="top-live-inner">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span class="top-live-label">EN VIVO</span>
+            <span class="top-live-text">Análisis de mercado en directo por TikTok — todos los días</span>
+            <span class="top-live-cta">Entrar al Live <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         CINTA DE COTIZACIONES
+         Movimiento continuo, como el tablero de un piso de operaciones. Los
+         valores son estáticos a propósito: es ambientación, no una cotización
+         real, y prometer precios en vivo que no lo son sería mentir.
+         ══════════════════════════════════════════════════════════════════ -->
+    <div class="ticker-tape" aria-hidden="true">
+        <div class="ticker-track">
+            <span class="tick up">MES <b>5 842.25</b> <i class="fa-solid fa-caret-up"></i> 0.42%</span>
+            <span class="tick down">NQ <b>20 517.75</b> <i class="fa-solid fa-caret-down"></i> 0.18%</span>
+            <span class="tick up">ES <b>5 843.50</b> <i class="fa-solid fa-caret-up"></i> 0.39%</span>
+            <span class="tick up">MNQ <b>20 520.00</b> <i class="fa-solid fa-caret-up"></i> 0.21%</span>
+            <span class="tick down">YM <b>43 118</b> <i class="fa-solid fa-caret-down"></i> 0.07%</span>
+            <span class="tick up">RTY <b>2 314.80</b> <i class="fa-solid fa-caret-up"></i> 0.55%</span>
+            <span class="tick up">CL <b>71.42</b> <i class="fa-solid fa-caret-up"></i> 1.12%</span>
+            <span class="tick down">GC <b>2 684.30</b> <i class="fa-solid fa-caret-down"></i> 0.24%</span>
+            <!-- duplicado para que el bucle sea continuo -->
+            <span class="tick up">MES <b>5 842.25</b> <i class="fa-solid fa-caret-up"></i> 0.42%</span>
+            <span class="tick down">NQ <b>20 517.75</b> <i class="fa-solid fa-caret-down"></i> 0.18%</span>
+            <span class="tick up">ES <b>5 843.50</b> <i class="fa-solid fa-caret-up"></i> 0.39%</span>
+            <span class="tick up">MNQ <b>20 520.00</b> <i class="fa-solid fa-caret-up"></i> 0.21%</span>
+            <span class="tick down">YM <b>43 118</b> <i class="fa-solid fa-caret-down"></i> 0.07%</span>
+            <span class="tick up">RTY <b>2 314.80</b> <i class="fa-solid fa-caret-up"></i> 0.55%</span>
+            <span class="tick up">CL <b>71.42</b> <i class="fa-solid fa-caret-up"></i> 1.12%</span>
+            <span class="tick down">GC <b>2 684.30</b> <i class="fa-solid fa-caret-down"></i> 0.24%</span>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="main-header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <span class="logo-text">CRISTO<span>ALTRUISTA</span></span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#inicio" class="nav-link active"><i class="fa-solid fa-house"></i> Inicio</a>
+                <a href="#cursos" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Cursos</a>
+                <a href="#metodo" class="nav-link"><i class="fa-solid fa-layer-group"></i> Método</a>
+                <a href="#calculadora" class="nav-link"><i class="fa-solid fa-calculator"></i> Calculadora</a>
+                <a href="#recursos" class="nav-link"><i class="fa-solid fa-folder-open"></i> Recursos</a>
+                <a href="https://www.tiktok.com/@cristoaltruistatrading" target="_blank" rel="noopener" class="nav-link tiktok-btn">
+                    <i class="fa-brands fa-tiktok"></i> TikTok Live
+                </a>
+                <!-- MAQUETA: el usuario del grupo es provisional; confirmar antes de difundir -->
+                <a href="https://t.me/cristoaltruistatrading" target="_blank" rel="noopener" class="nav-link telegram-btn">
+                    <i class="fa-brands fa-telegram"></i> Grupo
+                </a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://www.tiktok.com/@cristoaltruistatrading" target="_blank" rel="noopener" class="btn btn-tiktok-live">
+                    <span class="live-pulse"></span>
+                    <i class="fa-brands fa-tiktok"></i> EN VIVO
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir Menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with TikTok Live Banner -->
+    <section class="hero-section" id="inicio">
+        <div class="hero-glow"></div>
+        <!-- Velas de fondo: se dibujan solas y se mueven despacio. Es el gesto
+             de mercado más reconocible que existe. Puramente decorativo. -->
+        <div class="hero-candles" aria-hidden="true">
+            <span class="c up" style="--h:38%;--b:22%;--d:0s"></span>
+            <span class="c down" style="--h:26%;--b:40%;--d:.6s"></span>
+            <span class="c up" style="--h:52%;--b:18%;--d:.2s"></span>
+            <span class="c up" style="--h:44%;--b:34%;--d:1.1s"></span>
+            <span class="c down" style="--h:31%;--b:47%;--d:.4s"></span>
+            <span class="c up" style="--h:62%;--b:26%;--d:.9s"></span>
+            <span class="c down" style="--h:35%;--b:52%;--d:1.4s"></span>
+            <span class="c up" style="--h:57%;--b:38%;--d:.7s"></span>
+            <span class="c up" style="--h:70%;--b:30%;--d:1.6s"></span>
+            <span class="c down" style="--h:28%;--b:58%;--d:.3s"></span>
+            <span class="c up" style="--h:66%;--b:42%;--d:1.2s"></span>
+            <span class="c up" style="--h:78%;--b:35%;--d:.5s"></span>
+        </div>
+
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <span class="badge-icon"><i class="fa-solid fa-heart"></i></span>
+                <span>Comunidad educativa sin ánimo de lucro</span>
+            </div>
+
+            <h1 class="hero-title">
+                Futuros <span class="text-gradient">MES y NQ</span> con cuentas de fondeo
+            </h1>
+
+            <p class="hero-subtitle">
+                Formación en índices con método, gestión de riesgo y disciplina operativa:
+                el camino para superar una evaluación y, sobre todo, para
+                <strong>sostener la cuenta en el tiempo</strong>. Todo el material es de acceso libre.
+            </p>
+
+            <!-- Los tres puntos que definen a la academia, arriba del todo -->
+            <ul class="hero-pills">
+                <li><i class="fa-solid fa-chart-simple"></i> MES · NQ · MNQ</li>
+                <li><i class="fa-solid fa-building-columns"></i> Cuentas de fondeo</li>
+                <li><i class="fa-solid fa-shield-halved"></i> Gestión de riesgo</li>
+            </ul>
+
+            <div class="hero-buttons">
+                <a href="#cursos" class="btn btn-primary btn-lg">
+                    <i class="fa-solid fa-play"></i> Empezar por el módulo 1
+                </a>
+                <a href="https://t.me/cristoaltruistatrading" target="_blank" rel="noopener" class="btn btn-telegram btn-lg">
+                    <i class="fa-brands fa-telegram"></i> Unirme al grupo
+                </a>
+                <a href="#metodo" class="btn btn-outline btn-lg">
+                    <i class="fa-solid fa-compass"></i> Cómo trabajamos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-chart-simple"></i></div>
+                <div class="stat-info">
+                    <h3>Futuros</h3>
+                    <p>MES · NQ · MNQ</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-building-columns"></i></div>
+                <div class="stat-info">
+                    <h3>Fondeo</h3>
+                    <p>Pasar y sostener la cuenta</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-heart"></i></div>
+                <div class="stat-info">
+                    <h3>Sin fines de lucro</h3>
+                    <p>Material siempre gratuito</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-video"></i></div>
+                <div class="stat-info">
+                    <h3>30+</h3>
+                    <p>Clases en video</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses & Material Section -->
+    <section class="courses-section" id="cursos">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">MATERIAL DE ESTUDIO</div>
+                <h2 class="section-title">Explora las Módulos Educativos</h2>
+                <p class="section-desc">Selecciona la categoría que deseas estudiar. Todo organizado desde nivel principiante hasta avanzado.</p>
+            </div>
+
+            <!-- Search and Category Filters -->
+            <div class="filter-wrapper">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="course-search" placeholder="Buscar clase (ej. Opciones, Velas, RSI, Stop Loss)...">
+                </div>
+                <div class="category-tabs" id="category-tabs">
+                    <button class="tab-btn active" data-category="todos">
+                        <i class="fa-solid fa-border-all"></i> Todos los Módulos
+                    </button>
+                    <button class="tab-btn" data-category="analisis-tecnico">
+                        <i class="fa-solid fa-chart-candlestick"></i> Análisis Técnico
+                    </button>
+                    <button class="tab-btn" data-category="opciones">
+                        <i class="fa-solid fa-bolt"></i> Opciones (Calls/Puts)
+                    </button>
+                    <button class="tab-btn" data-category="gestion-riesgo">
+                        <i class="fa-solid fa-shield-heart"></i> Gestión de Riesgo
+                    </button>
+                    <button class="tab-btn" data-category="psicotrading">
+                        <i class="fa-solid fa-brain"></i> Psicología & Psicotrading
+                    </button>
+                </div>
+            </div>
+
+            <!-- Course Cards Grid -->
+            <div class="courses-grid" id="courses-container">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Cómo trabajamos: ATAS + trading algorítmico -->
+    <section class="metodo-section" id="metodo">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">CÓMO TRABAJAMOS</div>
+                <h2 class="section-title">Futuros, fondeo y disciplina</h2>
+                <p class="section-desc">
+                    El objetivo no es acertar una operación aislada, sino desarrollar un método
+                    capaz de cumplir las reglas de una cuenta de fondeo de forma sostenida.
+                </p>
+            </div>
+
+            <div class="metodo-grid">
+                <article class="metodo-card metodo-card-lead">
+                    <div class="metodo-icon"><i class="fa-solid fa-chart-simple"></i></div>
+                    <h3>Futuros de índices — MES y NQ</h3>
+                    <p>
+                        Nuestra especialidad. Trabajamos el micro E-mini del S&amp;P (<strong>MES</strong>)
+                        y el Nasdaq (<strong>NQ / MNQ</strong>): criterios de entrada, ubicación del
+                        stop y, con igual importancia, cuándo mantenerse fuera del mercado.
+                    </p>
+                    <ul class="metodo-list">
+                        <li><i class="fa-solid fa-check"></i> Estructura de mercado y niveles operativos de la sesión</li>
+                        <li><i class="fa-solid fa-check"></i> Rango de apertura y desarrollo de la sesión americana</li>
+                        <li><i class="fa-solid fa-check"></i> Tamaño de posición determinado por el riesgo asumido</li>
+                    </ul>
+                </article>
+
+                <article class="metodo-card metodo-card-lead">
+                    <div class="metodo-icon"><i class="fa-solid fa-building-columns"></i></div>
+                    <h3>Cuentas de fondeo</h3>
+                    <p>
+                        Superar la evaluación es solo el primer paso; <strong>mantener la cuenta</strong>
+                        es donde se decide todo. Trabajamos las reglas que provocan la mayoría de las
+                        pérdidas de cuenta: límite diario, pérdida máxima acumulada, consistencia y
+                        dimensionamiento de la posición.
+                    </p>
+                    <ul class="metodo-list">
+                        <li><i class="fa-solid fa-check"></i> Límite de pérdida diaria y su cumplimiento</li>
+                        <li><i class="fa-solid fa-check"></i> Pérdida máxima acumulada y regla de consistencia</li>
+                        <li><i class="fa-solid fa-check"></i> Plan de operación y registro de resultados</li>
+                    </ul>
+                </article>
+
+                <article class="metodo-card">
+                    <div class="metodo-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Trading algorítmico</h3>
+                    <p>
+                        Una estrategia que no puede expresarse en reglas no puede evaluarse con datos.
+                        Acompañamos el paso desde el criterio intuitivo hasta un sistema con entradas,
+                        salidas y gestión claramente definidas.
+                    </p>
+                </article>
+
+                <article class="metodo-card">
+                    <div class="metodo-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <h3>Las herramientas</h3>
+                    <p>
+                        Utilizamos <strong>ATAS</strong> para el análisis de volumen y flujo de órdenes.
+                        Es el instrumento con el que enseñamos, no el método en sí mismo: lo esencial
+                        es qué se observa y con qué criterio.
+                    </p>
+                </article>
+
+                <article class="metodo-card">
+                    <div class="metodo-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>Opciones financieras</h3>
+                    <p>
+                        Calls y Puts como recurso adicional para alumnos que ya manejan futuros con
+                        solvencia. Amplía las alternativas de cobertura y de exposición al mercado
+                        una vez consolidada la base.
+                    </p>
+                </article>
+
+                <article class="metodo-card metodo-card-wide">
+                    <div class="metodo-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                    <h3>Comunidad sin ánimo de lucro</h3>
+                    <p>
+                        No comercializamos cursos, señales, gestión de capital ni membresías. Todo el
+                        contenido es de acceso libre y continuará siéndolo. Si alguien solicita dinero
+                        en nombre de esta comunidad, no forma parte de ella.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Risk Calculator Section -->
+    <section class="calculator-section" id="calculadora">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">HERRAMIENTA DE APOYO</div>
+                <h2 class="section-title">Calculadora de posición</h2>
+                <p class="section-desc">
+                    Indicá el importe que estás dispuesto a arriesgar y la herramienta calcula el
+                    tamaño de la posición, el objetivo y su equivalente en dinero.
+                </p>
+            </div>
+
+            <div class="calculator-card">
+                <div class="calc-grid">
+                    <div class="calc-inputs">
+                        <div class="input-group">
+                            <label for="instrumento"><i class="fa-solid fa-chart-simple"></i> Contrato</label>
+                            <select id="instrumento">
+                                <optgroup label="Micro">
+                                    <option value="MES" selected>MES · Micro S&amp;P 500</option>
+                                    <option value="MNQ">MNQ · Micro Nasdaq</option>
+                                    <option value="M2K">M2K · Micro Russell</option>
+                                    <option value="MYM">MYM · Micro Dow</option>
+                                </optgroup>
+                                <optgroup label="E-mini">
+                                    <option value="ES">ES · E-mini S&amp;P 500</option>
+                                    <option value="NQ">NQ · E-mini Nasdaq</option>
+                                    <option value="RTY">RTY · E-mini Russell</option>
+                                    <option value="YM">YM · E-mini Dow</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="capital-riesgo"><i class="fa-solid fa-wallet"></i> Capital de riesgo por operación ($)</label>
+                            <input type="number" id="capital-riesgo" value="250" min="1" step="25">
+                            <small class="input-hint">Importe máximo que aceptás perder si la operación no resulta favorable.</small>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="stop-puntos"><i class="fa-solid fa-circle-stop"></i> Stop loss (puntos)</label>
+                            <input type="number" id="stop-puntos" value="10" min="0.25" step="0.25">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="ratio-rr"><i class="fa-solid fa-scale-balanced"></i> Relación riesgo / beneficio</label>
+                            <select id="ratio-rr">
+                                <option value="1">1 : 1</option>
+                                <option value="1.5">1 : 1.5</option>
+                                <option value="2" selected>1 : 2</option>
+                                <option value="3">1 : 3</option>
+                                <option value="4">1 : 4</option>
+                            </select>
+                        </div>
+
+                        <button id="btn-calcular-riesgo" class="btn btn-primary btn-block">
+                            <i class="fa-solid fa-calculator"></i> Calcular
+                        </button>
+                    </div>
+
+                    <div class="calc-results" id="calc-results">
+                        <h3 class="results-title"><i class="fa-solid fa-chart-pie"></i> Resultado</h3>
+
+                        <div class="result-box highlighted">
+                            <span class="result-label">Contratos</span>
+                            <span class="result-value text-accent" id="res-contratos">5</span>
+                        </div>
+
+                        <div class="result-box">
+                            <span class="result-label">Riesgo real de la operación</span>
+                            <span class="result-value" id="res-riesgo-total">$250.00</span>
+                        </div>
+
+                        <div class="result-box">
+                            <span class="result-label">Objetivo</span>
+                            <span class="result-value" id="res-objetivo">20 puntos</span>
+                        </div>
+
+                        <div class="result-box">
+                            <span class="result-label">Beneficio si alcanza el objetivo</span>
+                            <span class="result-value text-accent" id="res-beneficio">$500.00</span>
+                        </div>
+
+                        <div class="calc-alerta" id="calc-alerta" hidden></div>
+
+                        <div class="calc-tip">
+                            <i class="fa-solid fa-lightbulb"></i>
+                            El tamaño de la posición se define antes de entrar al mercado, a partir del
+                            riesgo asumido y de la distancia al stop. Es la variable que sí está
+                            bajo control del operador.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Downloadable Resources Section -->
+    <section class="resources-section" id="recursos">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">DESCARGAS Y PLANTILLAS</div>
+                <h2 class="section-title">Material de Apoyo & PDF</h2>
+                <p class="section-desc">Descarga guías rápidas, cheat-sheets de patrones de velas y plantillas para tu bitácora de trading.</p>
+            </div>
+
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <h3>Guía Rápida de Patrones de Velas</h3>
+                    <p>Resumen visual con las configuraciones de velas japonesas más efectivas de alta probabilidad.</p>
+                    <button class="btn btn-sm btn-outline resource-download-btn" onclick="alert('Descargando Guía Rápida de Patrones de Velas (PDF)...')">
+                        <i class="fa-solid fa-download"></i> Descargar PDF
+                    </button>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon"><i class="fa-solid fa-table"></i></div>
+                    <h3>Plantilla de Bitácora de Trading</h3>
+                    <p>Excel / PDF editable para registrar todas tus operaciones, ratio R/R y control emocional.</p>
+                    <button class="btn btn-sm btn-outline resource-download-btn" onclick="alert('Descargando Bitácora de Trading Excel/PDF...')">
+                        <i class="fa-solid fa-download"></i> Descargar Bitácora
+                    </button>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+                    <h3>Checklist de Confirmación de Entrada</h3>
+                    <p>Lista de verificación previa a ejecutar cualquier operación en Opciones o Futuros.</p>
+                    <button class="btn btn-sm btn-outline resource-download-btn" onclick="alert('Descargando Checklist de Entrada (PDF)...')">
+                        <i class="fa-solid fa-download"></i> Descargar Checklist
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Modal Player -->
+    <div class="video-modal" id="video-modal">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close" aria-label="Cerrar Video">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-video-container" id="modal-video-container">
+                <!-- Embedded Video Player injected here -->
+            </div>
+            <div class="modal-info">
+                <div class="modal-meta">
+                    <span class="badge badge-category" id="modal-category">Categoría</span>
+                    <span class="badge badge-level" id="modal-level">Nivel</span>
+                    <span class="modal-duration"><i class="fa-regular fa-clock"></i> <span id="modal-duration">00 min</span></span>
+                </div>
+                <h3 class="modal-title" id="modal-title">Título de la Clase</h3>
+                <p class="modal-desc" id="modal-desc">Descripción de la lección...</p>
+                <div class="modal-actions">
+                    <a href="https://www.tiktok.com/@cristoaltruistatrading" target="_blank" rel="noopener" class="btn btn-primary">
+                        <i class="fa-brands fa-tiktok"></i> Ver más en TikTok Live
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <span class="logo-text">CRISTO<span>ALTRUISTA</span></span>
+                </a>
+                <p>Comunidad educativa sin ánimo de lucro. Formación en futuros de índices, gestión
+                   de riesgo y análisis de mercado, en español y de acceso libre.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#cursos">Cursos por Categoría</a></li>
+                    <li><a href="#calculadora">Calculadora de Riesgo</a></li>
+                    <li><a href="#recursos">Material Descargable</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Canales oficiales</h4>
+                <a href="https://www.tiktok.com/@cristoaltruistatrading" target="_blank" rel="noopener" class="social-link">
+                    <i class="fa-brands fa-tiktok"></i> TikTok: @cristoaltruistatrading
+                </a>
+                <a href="https://t.me/cristoaltruistatrading" target="_blank" rel="noopener" class="social-link social-telegram">
+                    <i class="fa-brands fa-telegram"></i> Grupo de Telegram
+                </a>
+                <p class="social-nota">
+                    Estos son nuestros únicos canales oficiales. Cualquier otro que utilice este
+                    nombre no pertenece a la comunidad.
+                </p>
+            </div>
+        </div>
+        <!-- Aviso de riesgo — obligatorio en cualquier sitio que hable de mercados.
+             Redactado sin letra chica: si alguien lo lee entero, entiende de verdad
+             a qué se expone. Eso es lo coherente con una comunidad que no vende nada. -->
+        <div class="footer-disclaimer">
+            <div class="container">
+                <h4><i class="fa-solid fa-triangle-exclamation"></i> Aviso de riesgo — leelo antes de operar</h4>
+                <p>
+                    <strong>Esto es material educativo, no asesoría financiera.</strong> Cristo Altruista
+                    Trading es una comunidad sin ánimo de lucro. No somos asesores financieros
+                    registrados, no gestionamos dinero de terceros y no recomendamos comprar ni
+                    vender ningún instrumento.
+                </p>
+                <p>
+                    <strong>Operar conlleva riesgo real de pérdida.</strong> Los futuros, las opciones y
+                    los productos apalancados pueden hacerte perder la totalidad de tu capital, y en
+                    algunos casos más de lo depositado. La mayoría de las cuentas minoristas pierde
+                    dinero. Nunca operes con dinero que necesitás para vivir.
+                </p>
+                <p>
+                    <strong>Ningún resultado pasado garantiza resultados futuros.</strong> Los ejemplos,
+                    análisis en directo y backtests que mostramos son ilustrativos y no representan
+                    una expectativa de rendimiento. Cada persona es responsable de sus propias
+                    decisiones.
+                </p>
+                <p class="disclaimer-nota">
+                    ATAS es una marca de terceros y no está afiliada a esta comunidad; la mencionamos
+                    solo porque es la plataforma que usamos para enseñar análisis de mercado.
+                    <strong>No cobramos por nada.</strong> Si alguien te pide dinero en nombre de Cristo
+                    Altruista Trading, no somos nosotros — avisanos.
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Cristo Altruista Trading &middot; Comunidad educativa sin ánimo de lucro &middot; Contenido gratuito</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/courses_data.js"></script>
+    <script src="js/calculator.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
